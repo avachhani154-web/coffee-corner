@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Corner | Menu</title>
+    <link rel="stylesheet" href="cofee.css">
+</head>
+<body data-theme="light">
+    <header>
+        <div class="logo"><a href="cofee.html">☕ Coffee Corner</a></div>
+        <nav aria-label="Main navigation">
+            <a href="cofee.html">Home</a><a href="about.html">About</a>
+            <a class="active" aria-current="page" href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a><a href="feedback.html">Feedback</a>
+            <a href="contact.html">Contact</a><a href="account.html">Account</a>
+        </nav>
+        <div class="header-actions">
+            <form class="search-form" action="menu.html" method="get" role="search">
+                <input id="menu-search" type="search" name="q" aria-label="Search coffee menu" placeholder="Search coffee">
+                <button type="submit">Search</button>
+            </form>
+            <button id="theme-toggle" class="theme-btn" type="button">🌙 Dark Mode</button>
+        </div>
+    </header>
+    <main>
+        <section class="page-heading">
+            <p>OUR MENU</p>
+            <h1>Find your new favorite</h1>
+        </section>
+        <p id="search-results" class="search-results" role="status" aria-live="polite"></p>
+        <section class="menu">
+            <div class="coffee-container">
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Espresso">
+                    <div class="coffee-info"><h3>Espresso</h3><p>Strong and rich classic Italian coffee.</p><span class="price">₹120</span><a href="https://www.google.com/search?q=buy+espresso+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=80" alt="Cappuccino">
+                    <div class="coffee-info"><h3>Cappuccino</h3><p>Creamy coffee with smooth milk foam.</p><span class="price">₹160</span><a href="https://www.google.com/search?q=buy+cappuccino+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Caffe Latte">
+                    <div class="coffee-info"><h3>Caffe Latte</h3><p>Soft and creamy coffee with steamed milk.</p><span class="price">₹170</span><a href="https://www.google.com/search?q=buy+caffe+latte" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80" alt="Americano">
+                    <div class="coffee-info"><h3>Americano</h3><p>Simple, smooth and refreshing black coffee.</p><span class="price">₹130</span><a href="https://www.google.com/search?q=buy+americano+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=700&q=80" alt="Mocha">
+                    <div class="coffee-info"><h3>Mocha</h3><p>Delicious combination of coffee and chocolate.</p><span class="price">₹180</span><a href="https://www.google.com/search?q=buy+mocha+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=80" alt="Cold Coffee">
+                    <div class="coffee-info"><h3>Cold Coffee</h3><p>Cold, creamy and refreshing coffee drink.</p><span class="price">₹150</span><a href="https://www.google.com/search?q=buy+cold+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=700&q=80" alt="Macchiato">
+                    <div class="coffee-info"><h3>Macchiato</h3><p>Strong espresso topped with a little milk foam.</p><span class="price">₹175</span><a href="https://www.google.com/search?q=buy+macchiato+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=700&q=80" alt="Irish Coffee">
+                    <div class="coffee-info"><h3>Irish Coffee</h3><p>Rich coffee with a smooth creamy topping.</p><span class="price">₹200</span><a href="https://www.google.com/search?q=buy+irish+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80" alt="Flat White">
+                    <div class="coffee-info"><h3>Flat White</h3><p>Smooth espresso with silky steamed milk.</p><span class="price">₹165</span><a href="https://www.google.com/search?q=buy+flat+white+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+                <article class="coffee-card">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Black Coffee">
+                    <div class="coffee-info"><h3>Black Coffee</h3><p>Pure coffee with a bold and strong flavor.</p><span class="price">₹110</span><a href="https://www.google.com/search?q=buy+black+coffee" target="_blank" rel="noopener noreferrer" class="buy-btn">Buy Now</a></div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer><h2>☕ Coffee Corner</h2><p>Fresh Coffee • Happy Moments • Great Memories</p><p class="copyright">© 2026 Coffee Corner | Created for Class Work</p></footer>
+    <script src="cofee.js"></script>
+</body>
+</html>
